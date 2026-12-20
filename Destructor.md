@@ -21,9 +21,32 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+class Student:
+    # Constructor
+    def __init__(self, name):
+        self.name = name
+        print("Constructor called: Student object created for", self.name)
+
+    # Method to display details
+    def display(self):
+        print("Welcome,", self.name + "!")
+
+    # Destructor
+    def __del__(self):
+        print("Destructor called: Student object for", self.name, "destroyed")
+
+
+# Create an object and use it
+s = Student("Priya")
+s.display()
+
+# Explicitly delete the object to trigger the destructor
+del s
+
+print("End of program")
 
 ## 🧪 Output
+<img width="726" height="237" alt="image" src="https://github.com/user-attachments/assets/0b38ff99-4ba8-4a23-9219-fd5fcba81ba1" />
 
 ## Result
-
+the program was successfully
